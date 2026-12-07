@@ -13,9 +13,10 @@ const { REGIONS } = require('../data/regions');
 const { REGIONS_CONTENT_1 } = require('../data/regions-content-1');
 const { REGIONS_CONTENT_2 } = require('../data/regions-content-2');
 const { REGIONS_CONTENT_3 } = require('../data/regions-content-3');
+const { REGIONS_CONTENT_4 } = require('../data/regions-content-4');
 const { SERVICES } = require('../data/services');
 const { BLOG_DETAIL } = require('../data/blog-detail');
-const ALL_RC = { ...REGIONS_CONTENT_1, ...REGIONS_CONTENT_2, ...REGIONS_CONTENT_3 };
+const ALL_RC = { ...REGIONS_CONTENT_1, ...REGIONS_CONTENT_2, ...REGIONS_CONTENT_3, ...REGIONS_CONTENT_4 };
 
 const ROOT = path.resolve(__dirname, '..');
 const TODAY = new Date().toISOString().slice(0, 10);

@@ -293,6 +293,96 @@ const REGIONS = [
     arteries: 'Tavşanlı · Kömürcüler OSB',
     eta: '10–12 Dk',
     featured: false
+  },
+
+  // ── +11 KUZEY MARMARA & ÇEVRE BAĞLANTI BÖLGESİ ───────────────────────────
+  {
+    slug: 'sevindikli',
+    name: 'Sevindikli',
+    shortDesc: 'Kuzey Marmara Otoyolu Sevindikli Kavşağı, gişe çıkışı ve köy bağlantı yollarında 7/24 oto çekici.',
+    arteries: 'O-7 Sevindikli Kavşağı · KMO Gişeleri',
+    eta: '10–12 Dk',
+    featured: false
+  },
+  {
+    slug: 'mollafenari',
+    name: 'Mollafenari',
+    shortDesc: 'Mollafenari Orman Yolu, Kuzey Marmara bağlantısı ve mesire güzergâhında 7/24 acil oto kurtarma.',
+    arteries: 'Mollafenari Yolu · KMO Bağlantısı',
+    eta: '10–12 Dk',
+    featured: false
+  },
+  {
+    slug: 'koseler',
+    name: 'Köseler',
+    shortDesc: 'Köseler Mahallesi, İMES arka çıkışı ve Kuzey Marmara otoyol aksında hızlı ticari ve binek çekici.',
+    arteries: 'Köseler · İMES & KMO Kavşağı',
+    eta: '10–12 Dk',
+    featured: false
+  },
+  {
+    slug: 'cerkesli',
+    name: 'Çerkeşli',
+    shortDesc: 'Çerkeşli, İMES OSB ve Dilovası kuzey sanayi bağlantı yollarında 7/24 kayar kasa çekici.',
+    arteries: 'Çerkeşli · İMES OSB · Bağlantı Yolu',
+    eta: '10–12 Dk',
+    featured: false
+  },
+  {
+    slug: 'cumakoy',
+    name: 'Cumaköy',
+    shortDesc: 'Cumaköy, Mollafenari hattı ve Kuzey Marmara kuzey geçiş güzergâhında 7/24 yol yardım ve çekici.',
+    arteries: 'Cumaköy · Kuzey Geçiş Hattı',
+    eta: '10–12 Dk',
+    featured: false
+  },
+  {
+    slug: 'kadilli',
+    name: 'Kadıllı',
+    shortDesc: 'Kadıllı, Ovacık sınırı ve Gebze–Şile arka bağlantı yollarında 7/24 nöbetçi kurtarıcı.',
+    arteries: 'Kadıllı · Gebze–Şile Bağlantısı',
+    eta: '10–12 Dk',
+    featured: false
+  },
+  {
+    slug: 'mudarli',
+    name: 'Mudarlı',
+    shortDesc: 'Mudarlı, Denizli ve Gebze kuzey kırsal yollarında arazi, SUV ve binek araçlar için 7/24 çekici.',
+    arteries: 'Mudarlı · Denizli Köy Yolu',
+    eta: '10–12 Dk',
+    featured: false
+  },
+  {
+    slug: 'ovacik',
+    name: 'Ovacık',
+    shortDesc: 'Gebze Ovacık Mahallesi ve Kuzey Marmara paralel bağlantı aksında 7/24 kesintisiz oto kurtarma.',
+    arteries: 'Ovacık · KMO Kuzey Paraleli',
+    eta: '10–12 Dk',
+    featured: false
+  },
+  {
+    slug: 'demirciler',
+    name: 'Demirciler',
+    shortDesc: 'Demirciler, Makine İhtisas OSB çevresi ve Dilovası kuzey yollarında 7/24 çekici ve filo desteği.',
+    arteries: 'Demirciler · Makine OSB Hattı',
+    eta: '10–12 Dk',
+    featured: false
+  },
+  {
+    slug: 'kmo-sekerpinar',
+    name: 'KMO Şekerpınar',
+    shortDesc: 'Kuzey Marmara Otoyolu Şekerpınar–Çayırova gişeleri ve viyadüklerinde 7/24 otoyol çekici.',
+    arteries: 'O-7 Şekerpınar Gişeleri · KMO',
+    eta: '9–12 Dk',
+    featured: false
+  },
+  {
+    slug: 'kmo-liman',
+    name: 'KMO Dilovası',
+    shortDesc: 'Kuzey Marmara Otoyolu Dilovası–Liman bağlantısı ve O-5 kesişiminde 7/24 acil otoyol kurtarma.',
+    arteries: 'O-7 Dilovası Kavşağı · O-5 Kesişimi',
+    eta: '10–12 Dk',
+    featured: false
   }
 ];
 

@@ -69,7 +69,8 @@ const BUSINESS = {
    * Hesaplar açıldığında sadece aşağıdaki değerler doldurulup generator çalıştırılır.
    */
   analytics: {
-    gtmId: 'GTM-TTVLQCD9',         // Google Tag Manager
+    gtmId: 'GTM-TTVLQCD9',         // Google Tag Manager (Analitik)
+    adsGtmId: 'GTM-TB4ZH234',      // Google Tag Manager (Google Ads)
     ga4Id: '',                     // Örn: 'G-XXXXXXXXXX'
     adsId: '',                     // Örn: 'AW-XXXXXXXXXX'
     adsCallConversion: '',         // Örn: 'AW-XXXXXXXXXX/AbCdEfGhIjKlMnOp' (Birincil: Telefon)

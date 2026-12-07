@@ -18,7 +18,7 @@
 - Ticari, Panelvan & OSB Çekici: https://gebzeacilcekici.tr/hizmetler/ticari-osb-cekici.html
 - Şehirlerarası Araç Taşıma: https://gebzeacilcekici.tr/hizmetler/sehirlerarasi-arac-tasima.html
 
-## Hizmet Bölgeleri (35 Bölge)
+## Hizmet Bölgeleri (46 Bölge)
 - Gebze Çekici (5–8 Dk): https://gebzeacilcekici.tr/bolgeler/gebze-oto-cekici.html
 - GOSB Çekici (7–10 Dk): https://gebzeacilcekici.tr/bolgeler/gosb-oto-cekici.html
 - TEM Otoyolu Çekici (8–11 Dk): https://gebzeacilcekici.tr/bolgeler/tem-otoyolu-oto-cekici.html
@@ -54,3 +54,14 @@
 - Gebze Sanayi Çekici (6–9 Dk): https://gebzeacilcekici.tr/bolgeler/gebze-sanayi-sitesi-oto-cekici.html
 - Tuzla OSB Çekici (10–12 Dk): https://gebzeacilcekici.tr/bolgeler/tuzla-osb-oto-cekici.html
 - Tavşanlı Çekici (10–12 Dk): https://gebzeacilcekici.tr/bolgeler/tavsanli-oto-cekici.html
+- Sevindikli Çekici (10–12 Dk): https://gebzeacilcekici.tr/bolgeler/sevindikli-oto-cekici.html
+- Mollafenari Çekici (10–12 Dk): https://gebzeacilcekici.tr/bolgeler/mollafenari-oto-cekici.html
+- Köseler Çekici (10–12 Dk): https://gebzeacilcekici.tr/bolgeler/koseler-oto-cekici.html
+- Çerkeşli Çekici (10–12 Dk): https://gebzeacilcekici.tr/bolgeler/cerkesli-oto-cekici.html
+- Cumaköy Çekici (10–12 Dk): https://gebzeacilcekici.tr/bolgeler/cumakoy-oto-cekici.html
+- Kadıllı Çekici (10–12 Dk): https://gebzeacilcekici.tr/bolgeler/kadilli-oto-cekici.html
+- Mudarlı Çekici (10–12 Dk): https://gebzeacilcekici.tr/bolgeler/mudarli-oto-cekici.html
+- Ovacık Çekici (10–12 Dk): https://gebzeacilcekici.tr/bolgeler/ovacik-oto-cekici.html
+- Demirciler Çekici (10–12 Dk): https://gebzeacilcekici.tr/bolgeler/demirciler-oto-cekici.html
+- KMO Şekerpınar Çekici (9–12 Dk): https://gebzeacilcekici.tr/bolgeler/kmo-sekerpinar-oto-cekici.html
+- KMO Dilovası Çekici (10–12 Dk): https://gebzeacilcekici.tr/bolgeler/kmo-liman-oto-cekici.html

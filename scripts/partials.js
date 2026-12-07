@@ -87,8 +87,9 @@ function renderHead({ title, description, canonicalPath, preloadHero, jsonLd, no
     ? `\n  <link rel="preload" as="image" href="/images/${preloadHero}-m.webp" media="(max-width: 768px)" fetchpriority="high">
   <link rel="preload" as="image" href="/images/${preloadHero}.webp" media="(min-width: 769px)" fetchpriority="high">`
     : '';
-  const gtmBlock = BUSINESS.analytics.gtmId
-    ? `\n  <script async src="https://www.googletagmanager.com/gtm.js?id=${esc(BUSINESS.analytics.gtmId)}"></script>
+  const gtmIds = [BUSINESS.analytics.gtmId, BUSINESS.analytics.adsGtmId].filter(Boolean);
+  const gtmBlock = gtmIds.length
+    ? `\n  ${gtmIds.map(id => `<script async src="https://www.googletagmanager.com/gtm.js?id=${esc(id)}"></script>`).join('\n  ')}
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -266,7 +267,7 @@ function renderFooter() {
             <h3>Kurumsal</h3>
             <ul>
               <li><a href="/hakkimizda.html">Hakkımızda &amp; Filo</a></li>
-              <li><a href="/bolgeler/">Tüm Bölgeler (35)</a></li>
+              <li><a href="/bolgeler/">Tüm Bölgeler (46)</a></li>
               <li><a href="/galeri.html">Saha Operasyonları</a></li>
               <li><a href="/blog/">Sürücü Rehberi</a></li>
               <li><a href="/iletisim.html">İletişim &amp; Konum</a></li>
