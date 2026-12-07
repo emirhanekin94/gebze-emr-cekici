@@ -1,0 +1,29 @@
+# Yayın Öncesi Tamamlanacak Brifing & Kimlik Listesi
+
+Site tasarımı onaylanıp tüm iç sayfalar (35 bölge, 9 hizmet, blog, kurumsal, KVKK, sitemap) üretildikten sonra yayına çıkmadan önce aşağıdaki alanlar gerçek bilgilerle güncellenecektir (`data/business.js` Tek Kaynak):
+
+## 1. Firma & Yasal Kimlik (Footer NAP + KVKK + Reklamveren Doğrulaması)
+- [x] **Marka Adı** (`Gebze Çekici`)
+- [x] **Ticari Unvan** (`Gebze Çekici Oto Kurtarma ve Yol Yardım Hizmetleri`)
+- [x] **Domain** (`https://gebzeacilcekici.tr`)
+- [x] **Ana Telefon Numarası** (`0542 124 54 48` / `+905421245448`)
+- [x] **WhatsApp Business Numarası** (`905421245448`)
+- [x] **Kurumsal E-posta Adresi** (Kullanıcı talebiyle kullanılmıyor)
+- [x] **Açık Fiziksel Adres** (`Sultan Orhan, 1110/1. Sk. 5-3, 41400 Gebze/Kocaeli`)
+- [ ] **Google İşletme Profili (GBP)** gerçek harita paylaşım linki (varsa)
+
+## 2. Analitik, Search Console & Google Ads Altyapısı
+- [ ] **GA4 Ölçüm Kimliği** (`G-XXXXXXXXXX`)
+- [ ] **Google Search Console** doğrulama kodu (`google-site-verification`)
+- [ ] **Google Ads Kimliği** (`AW-XXXXXXXXXX`)
+- [ ] **Birincil Dönüşüm Etiketi (Telefon)** (`AW-XXXXXXXXXX/XXXX`)
+- [ ] **İkincil Dönüşüm Etiketi (WhatsApp)** (`AW-XXXXXXXXXX/XXXX`)
+- [ ] **Getpin Ads Guard v3.0 `SITE_ID`** — Şu an: `gebze-emr` (panele eklenip `AW-` etiketiyle bağlanacak)
+
+## 3. Google Ads Kampanya Kurulumu İçin Ek Brifing (Anayasa Bölüm 0)
+- [ ] Vergi No / TCKN & yönetici MCC CID
+- [ ] Önceki Google Ads hesap/askı geçmişi
+- [ ] Günlük reklam bütçesi (₺) ve aylık tavan
+- [ ] Ortalama iş tutarı (₺), brüt katkı marjı (%), çağrı kapanış oranı (%)
+- [ ] Bilinen rakip çekici firma adları (NEG_07 için)
+- [ ] Çağrı kaydı / santral / iş takip düzeni (OCT için)
