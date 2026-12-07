@@ -1,0 +1,8 @@
+wrangler.jsonc
+.assetsignore
+.git
+.gitignore
+netlify.toml
+TODO_BRIFING.md
+scripts/
+data/
