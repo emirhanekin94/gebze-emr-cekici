@@ -3,9 +3,9 @@
 Site tasarımı onaylanıp tüm iç sayfalar (35 bölge, 9 hizmet, blog, kurumsal, KVKK, sitemap) üretildikten sonra yayına çıkmadan önce aşağıdaki alanlar gerçek bilgilerle güncellenecektir (`data/business.js` Tek Kaynak):
 
 ## 1. Firma & Yasal Kimlik (Footer NAP + KVKK + Reklamveren Doğrulaması)
-- [x] **Marka Adı** (`Gebze Çekici`)
-- [x] **Ticari Unvan** (`Gebze Çekici Oto Kurtarma ve Yol Yardım Hizmetleri`)
-- [x] **Domain** (`https://gebzeacilcekici.tr`)
+- [x] **Marka Adı** (`Çayırova Oto Çekici`)
+- [x] **Ticari Unvan** (`Çayırova Oto Çekici ve Yol Yardım Hizmetleri`)
+- [x] **Domain** (`https://cayirovaotocekici.com`)
 - [x] **Ana Telefon Numarası** (`0542 124 54 48` / `+905421245448`)
 - [x] **WhatsApp Business Numarası** (`905421245448`)
 - [x] **Kurumsal E-posta Adresi** (Kullanıcı talebiyle kullanılmıyor)

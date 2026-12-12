@@ -9,8 +9,8 @@
 
   var cfg = window.__SITE_ADS__ || {};
   var WHATSAPP_PHONE = cfg.whatsapp || '905421245448';
-  var BRAND_NAME = cfg.brand || 'Gebze Çekici';
-  var PAGE_REGION = cfg.regionName || 'Gebze';
+  var BRAND_NAME = cfg.brand || 'Çayırova Oto Çekici';
+  var PAGE_REGION = cfg.regionName || 'Çayırova';
 
   // ── 1. Deferred GA4 & Google Ads (gtag.js) Loader ──────────────────────────
   var gtagLoaded = false;

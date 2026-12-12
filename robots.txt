@@ -4,4 +4,4 @@ Allow: /
 User-agent: AdsBot-Google
 Allow: /
 
-Sitemap: https://gebzeacilcekici.tr/sitemap.xml
+Sitemap: https://cayirovaotocekici.com/sitemap.xml
