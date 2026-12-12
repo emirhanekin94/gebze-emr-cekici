@@ -11,6 +11,14 @@
 const REGIONS = [
   // ── İLK 6 STRATEJİK VİTRİN BÖLGESİ (FEATURED) ─────────────────────────────
   {
+    slug: 'cayirova',
+    name: 'Çayırova',
+    shortDesc: 'Fatih Caddesi, Özgürlük, Yenimahalle ve Tuzla sınır hattında 7/24 kayar kasa ve aparatlı çekici.',
+    arteries: 'Fatih Cd. · E-5 Bağlantısı · Çayırova',
+    eta: '5–8 Dk',
+    featured: true
+  },
+  {
     slug: 'gebze',
     name: 'Gebze',
     shortDesc: 'Hükümet Caddesi, Yeni Bağdat Caddesi, Çarşı ve D-100 merkez bağlantılarında 7/24 nöbetçi kayar kasa çekici.',
@@ -40,14 +48,6 @@ const REGIONS = [
     shortDesc: 'Darıca Sahil, İstasyon Caddesi, Nenehatun ve Osmangazi Mahallesi genelinde 7/24 hızlı oto çekici.',
     arteries: 'Darıca Sahil · İstasyon Cd. · Bağlarbaşı',
     eta: '8–11 Dk',
-    featured: true
-  },
-  {
-    slug: 'cayirova',
-    name: 'Çayırova',
-    shortDesc: 'Fatih Caddesi, Özgürlük, Yenimahalle ve Tuzla sınır hattında 7/24 kayar kasa ve aparatlı çekici.',
-    arteries: 'Fatih Cd. · E-5 Bağlantısı · Çayırova',
-    eta: '8–12 Dk',
     featured: true
   },
   {

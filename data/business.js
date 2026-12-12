@@ -19,14 +19,14 @@
  * ============================================================================
  */
 
-const SITE_URL = 'https://gebzeacilcekici.tr';
+const SITE_URL = 'https://cayirovaotocekici.com';
 
 const BUSINESS = {
-  name: 'Gebze Çekici',
-  shortName: 'Gebze Çekici',
-  legalName: 'Gebze Çekici Oto Kurtarma ve Yol Yardım Hizmetleri',
-  navSub: '7/24 Gebze Acil Çekici Filosu',
-  slogan: 'Gebze, TEM, E-5, GOSB ve Çevresinde 7/24 En Yakın Oto Çekici ve Profesyonel Oto Kurtarma',
+  name: 'Çayırova Oto Çekici',
+  shortName: 'Çayırova Çekici',
+  legalName: 'Çayırova Oto Çekici ve Yol Yardım Hizmetleri',
+  navSub: '7/24 Çayırova & Gebze Nöbetçi Filosu',
+  slogan: 'Çayırova, Gebze, TEM, E-5, GOSB ve Çevresinde 7/24 En Yakın Oto Çekici ve Profesyonel Oto Kurtarma',
   themeId: 'cloud-indigo',
 
   phoneDisplay: '0542 124 54 48',
@@ -82,7 +82,7 @@ const BUSINESS = {
     base: 'hero-vip-cekici',
     w: 800,
     h: 600,
-    alt: 'Gebze Çekici hidrolik kayar kasa platform üzerinde hasarsız araç taşıma operasyonu'
+    alt: 'Çayırova Oto Çekici hidrolik kayar kasa platform üzerinde hasarsız araç taşıma operasyonu'
   }
 };
 
@@ -139,7 +139,7 @@ const REVIEWS = [
     name: 'Burak Ö.',
     region: 'TEM Gebze Gişeleri',
     date: '2 hafta önce',
-    text: 'İstanbul yönünde gişelere 2 km kala şanzıman uyarısı verdi ve araç kilitlendi. Gebze Çekici ekibi 10 dakikada yanımdaydı. Tekerlek aparatlarıyla sürüklemeden yükleyip Gebze Sanayi’deki ustama bıraktılar.'
+    text: 'İstanbul yönünde gişelere 2 km kala şanzıman uyarısı verdi ve araç kilitlendi. Çayırova Oto Çekici ekibi 10 dakikada yanımdaydı. Tekerlek aparatlarıyla sürüklemeden yükleyip Gebze Sanayi’deki ustama bıraktılar.'
   },
   {
     name: 'Elif K.',

@@ -77,7 +77,7 @@ function faqSchema(faqs) {
   };
 }
 
-function renderHead({ title, description, canonicalPath, preloadHero, jsonLd, noindex = false, placeName = 'Gebze, Kocaeli' }) {
+function renderHead({ title, description, canonicalPath, preloadHero, jsonLd, noindex = false, placeName = 'Çayırova, Kocaeli' }) {
   const canonical = canonicalPath ? SITE_URL + canonicalPath : '';
   const robots = noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large';
   const gscMeta = BUSINESS.analytics.searchConsoleVerification
@@ -208,7 +208,7 @@ function renderHeaderNav(regionCtx) {
 
     <div class="drawer-foot">
       <span class="drawer-status"><span class="live-dot"></span> 7/24 Aktif Nöbetçi Filo</span>
-      <span class="drawer-meta">Gebze, Kocaeli &middot; Oto Çekici &amp; Yol Yardım</span>
+      <span class="drawer-meta">Çayırova &amp; Gebze, Kocaeli &middot; Oto Çekici &amp; Yol Yardım</span>
     </div>
   </nav>`;
 }
@@ -223,14 +223,14 @@ function renderFooter() {
             <img src="/images/logo.svg" alt="${esc(BUSINESS.name)} Logo" width="32" height="32" loading="lazy">
             <span>${esc(BUSINESS.name.toUpperCase())}</span>
           </a>
-          <p class="f-strip-sub">Gebze, TEM Otoyolu, E-5, GOSB, Darıca ve Çayırova genelinde 7/24 kesintisiz oto çekici ve yol yardım.</p>
+          <p class="f-strip-sub">Çayırova, Gebze, Şekerpınar, GOSB, TEM Otoyolu, E-5 ve Darıca genelinde 7/24 kesintisiz oto çekici ve yol yardım.</p>
         </div>
         <div class="f-strip-actions">
           <a href="tel:${BUSINESS.phoneTel}" class="f-btn-white" data-call-placement="footer_nap">
             ${ICONS.phone}
             <span>${esc(BUSINESS.phoneDisplay)}</span>
           </a>
-          <a href="https://api.whatsapp.com/send?phone=${BUSINESS.whatsappNumber}" class="f-btn-glass btn-send-location" data-region="Gebze" rel="noopener noreferrer">
+          <a href="https://api.whatsapp.com/send?phone=${BUSINESS.whatsappNumber}" class="f-btn-glass btn-send-location" data-region="Çayırova" rel="noopener noreferrer">
             ${ICONS.whatsapp}
             <span>WhatsApp Konum</span>
           </a>
@@ -254,8 +254,8 @@ function renderFooter() {
           <div class="f-col">
             <h3>Popüler Bölgeler</h3>
             <ul>
-              <li><a href="/bolgeler/gebze-oto-cekici.html">Gebze Çekici</a></li>
               <li><a href="/bolgeler/cayirova-oto-cekici.html">Çayırova Çekici</a></li>
+              <li><a href="/bolgeler/gebze-oto-cekici.html">Gebze Çekici</a></li>
               <li><a href="/bolgeler/sekerpinar-oto-cekici.html">Şekerpınar Çekici</a></li>
               <li><a href="/bolgeler/gosb-oto-cekici.html">GOSB Çekici</a></li>
               <li><a href="/bolgeler/tem-otoyolu-oto-cekici.html">TEM Otoyolu Çekici</a></li>
@@ -304,7 +304,7 @@ function renderFooter() {
 }
 
 function renderStickyActions(regionName) {
-  const targetRegion = regionName || 'Gebze';
+  const targetRegion = regionName || 'Çayırova';
   return `
   <div class="sticky-actions mobile-sticky-dock" role="region" aria-label="Acil İletişim Barı">
     <a href="tel:${BUSINESS.phoneTel}" class="sticky-btn sticky-call" data-call-placement="sticky_bar_call">
@@ -322,7 +322,7 @@ function renderScripts(regionName) {
   const adsConfig = {
     brand: BUSINESS.name,
     whatsapp: BUSINESS.whatsappNumber,
-    regionName: regionName || 'Gebze',
+    regionName: regionName || 'Çayırova',
     ga4Id: BUSINESS.analytics.ga4Id,
     adsId: BUSINESS.analytics.adsId,
     adsCallConversion: BUSINESS.analytics.adsCallConversion,

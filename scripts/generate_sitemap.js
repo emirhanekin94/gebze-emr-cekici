@@ -22,7 +22,7 @@ const ROOT = path.resolve(__dirname, '..');
 const TODAY = new Date().toISOString().slice(0, 10);
 
 const urls = [
-  { loc: '/', priority: '1.0', changefreq: 'weekly', img: BUSINESS.heroImage.base, imgTitle: 'Gebze 7/24 Oto Çekici ve Oto Kurtarma' },
+  { loc: '/', priority: '1.0', changefreq: 'weekly', img: BUSINESS.heroImage.base, imgTitle: 'Çayırova Oto Çekici ve 7/24 Oto Kurtarma' },
   { loc: '/bolgeler/', priority: '0.9', changefreq: 'weekly' },
   { loc: '/hizmetler/', priority: '0.9', changefreq: 'monthly' },
   { loc: '/blog/', priority: '0.8', changefreq: 'weekly' },
@@ -37,7 +37,7 @@ const urls = [
     img: (ALL_RC[r.slug] && ALL_RC[r.slug].heroImg) || BUSINESS.heroImage.base,
     imgTitle: `${r.name} 7/24 Oto Çekici ve Oto Kurtarma`
   })),
-  ...SERVICES.map(s => ({ loc: `/hizmetler/${s.slug}.html`, priority: '0.85', changefreq: 'monthly', img: s.img, imgTitle: `${s.name} — Gebze Çekici` })),
+  ...SERVICES.map(s => ({ loc: `/hizmetler/${s.slug}.html`, priority: '0.85', changefreq: 'monthly', img: s.img, imgTitle: `${s.name} — ${BUSINESS.name}` })),
   ...BLOG_DETAIL.map(b => ({ loc: `/blog/${b.slug}.html`, priority: '0.75', changefreq: 'monthly', img: b.img, imgTitle: b.title }))
 ];
 
@@ -70,7 +70,7 @@ Sitemap: ${SITE_URL}/sitemap.xml
 fs.writeFileSync(path.join(ROOT, 'robots.txt'), robotsTxt, 'utf8');
 
 // 3. llms.txt
-const llmsTxt = `# ${BUSINESS.name} — Gebze 7/24 Oto Çekici & Oto Kurtarma
+const llmsTxt = `# ${BUSINESS.name} — Çayırova & Gebze 7/24 Oto Çekici & Oto Kurtarma
 
 > ${BUSINESS.slogan}
 
@@ -131,7 +131,7 @@ fs.writeFileSync(path.join(ROOT, 'netlify.toml'), netlifyToml, 'utf8');
 
 // 5. site.webmanifest
 const manifest = {
-  name: `${BUSINESS.name} — Gebze 7/24 Oto Çekici`,
+  name: `${BUSINESS.name} — 7/24 Acil Oto Çekici`,
   short_name: BUSINESS.shortName,
   start_url: '/',
   display: 'standalone',

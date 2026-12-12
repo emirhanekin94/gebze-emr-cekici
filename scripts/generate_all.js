@@ -56,7 +56,7 @@ function localBusinessSchema({ canonicalPath, areaServed, locality, includeCatal
     '@type': ['AutoRepair', 'EmergencyService', 'TowingService'],
     '@id': SITE_URL + '/#organization',
     name: BUSINESS.name,
-    alternateName: 'Gebze Acil Çekici',
+    alternateName: 'Çayırova Çekici',
     legalName: BUSINESS.legalName,
     url: SITE_URL + canonicalPath,
     logo: SITE_URL + '/images/logo.svg',
@@ -76,7 +76,7 @@ function localBusinessSchema({ canonicalPath, areaServed, locality, includeCatal
         closes: '23:59'
       }
     ],
-    areaServed: areaServed || 'Gebze, Kocaeli',
+    areaServed: areaServed || 'Çayırova ve Gebze, Kocaeli',
     address: {
       '@type': 'PostalAddress',
       streetAddress: BUSINESS.address.street,
@@ -100,7 +100,7 @@ function localBusinessSchema({ canonicalPath, areaServed, locality, includeCatal
   if (includeCatalog) {
     schema.hasOfferCatalog = {
       '@type': 'OfferCatalog',
-      name: 'Gebze 7/24 Oto Çekici ve Yol Yardım Hizmetleri',
+      name: 'Çayırova ve Gebze 7/24 Oto Çekici ve Yol Yardım Hizmetleri',
       itemListElement: SERVICES.map(s => ({
         '@type': 'Offer',
         itemOffered: {
@@ -121,7 +121,7 @@ function websiteSchema() {
     '@type': 'WebSite',
     '@id': SITE_URL + '/#website',
     name: BUSINESS.name,
-    alternateName: 'Gebze Acil Çekici',
+    alternateName: 'Çayırova Çekici',
     url: SITE_URL + '/',
     inLanguage: 'tr-TR',
     publisher: { '@id': SITE_URL + '/#organization' }
@@ -172,26 +172,26 @@ function renderLightboxModal() {
 }
 
 const STEPS_COMMON = [
-  { num: '01', title: 'Konum & Sabit Fiyat', desc: 'Gebze çekici hattımızı arayın veya WhatsApp’tan konum gönderin; yola çıkmadan net sabit fiyatı anında öğrenin.' },
-  { num: '02', title: 'En Yakın Çekici Sevki', desc: 'Gebze Merkez, GOSB, TEM, Darıca ve Çayırova nöbetçi noktalarımızdan size en yakın oto kurtarma aracımız harekete geçer.' },
+  { num: '01', title: 'Konum & Sabit Fiyat', desc: 'Çayırova oto çekici hattımızı arayın veya WhatsApp’tan konum gönderin; yola çıkmadan net sabit fiyatı anında öğrenin.' },
+  { num: '02', title: 'En Yakın Çekici Sevki', desc: 'Çayırova, Şekerpınar, Gebze, GOSB, TEM ve Darıca nöbetçi noktalarımızdan size en yakın oto kurtarma aracımız harekete geçer.' },
   { num: '03', title: 'Sıfır Hasarlı Yükleme', desc: 'Düşük eğimli hidrolik kayar kasa ve tekerlek aparatlarıyla tampona temas etmeden 4 noktadan güvenli sabitleme yapılır.' },
-  { num: '04', title: 'Güvenli Teslimat', desc: 'Aracınız Gebze Oto Sanayi, yetkili servis veya belirttiğiniz adrese özenle indirilerek teslim edilir.' }
+  { num: '04', title: 'Güvenli Teslimat', desc: 'Aracınız Çayırova ve Gebze Oto Sanayi, yetkili servis veya belirttiğiniz adrese özenle indirilerek teslim edilir.' }
 ];
 
 const WHY_COMMON = [
-  { num: '01.', icon: ICONS.clock, title: 'En Yakın Gebze Çekici Ağı', desc: 'Gebze Merkez, TEM Gişeleri, D-100, GOSB, Darıca, Çayırova ve Dilovası nöbetçi noktalarımızla uzun süre beklemezsiniz.' },
+  { num: '01.', icon: ICONS.clock, title: 'En Yakın Çayırova & Gebze Çekici Ağı', desc: 'Çayırova Merkez, Şekerpınar, Gebze, TEM Gişeleri, D-100, GOSB, Darıca ve Dilovası nöbetçi noktalarımızla uzun süre beklemezsiniz.' },
   { num: '02.', icon: ICONS.truck, title: 'Düşük Eğimli Kayar Kasa Filo', desc: 'Alçak tamponlu, lüks, spor ve elektrikli araçlar için geliştirilmiş hidrolik kayar kasa rampalarla alt takım teması sıfırlanır.' },
   { num: '03.', icon: ICONS.shield, title: 'Telefonda Net Sabit Fiyat', desc: 'Yola çıkmadan önce güzergâh ve araç tipine göre tek net fiyat verilir; yükleme sonrası gece farkı veya sürpriz ek ücret çıkmaz.' },
   { num: '04.', icon: ICONS.pin, title: 'Aparatlı & Kapalı Otopark Donanımı', desc: 'Vitesi P konumunda kilitli otomatik araçlar için tekerlek altı Go-Jak doli aparatları ve alçak tavanlı garaj kurtarıcıları.' },
-  { num: '05.', icon: ICONS.phone, title: 'Aracısız Doğrudan 7/24 Ekip', desc: 'Çağrı merkezi bekletmesi olmadan gece 03.00’te dahi doğrudan Gebze saha operatörümüze ulaşırsınız.' },
-  { num: '06.', icon: ICONS.check, title: 'Gebze & Otoyol Arter Hakimiyeti', desc: 'TEM Gebze Gişeleri, D-100, Kuzey Marmara, Osmangazi Köprüsü ve tüm OSB giriş prosedürlerine tam hakim deneyimli şoförler.' }
+  { num: '05.', icon: ICONS.phone, title: 'Aracısız Doğrudan 7/24 Ekip', desc: 'Çağrı merkezi bekletmesi olmadan gece 03.00’te dahi doğrudan Çayırova ve Gebze saha operatörümüze ulaşırsınız.' },
+  { num: '06.', icon: ICONS.check, title: 'Çayırova & Otoyol Arter Hakimiyeti', desc: 'Çayırova, Şekerpınar, TEM, D-100, Kuzey Marmara, Osmangazi Köprüsü ve tüm OSB giriş prosedürlerine tam hakim deneyimli şoförler.' }
 ];
 
 function renderServiceCards(list) {
   return list.map(s => `
     <a href="/hizmetler/${s.slug}.html" class="svc-row-card">
       <div class="svc-thumb">
-        ${pictureTag(s.img, `${s.name} — Gebze ${BUSINESS.name}`)}
+        ${pictureTag(s.img, `${s.name} — ${BUSINESS.name}`)}
       </div>
       <div class="svc-content">
         <h3 class="svc-title">${esc(s.name)}</h3>
@@ -256,8 +256,8 @@ function renderBlogCards(posts) {
 function buildHome() {
   const bc = [{ label: 'Ana Sayfa', href: '/' }];
   const head = renderHead({
-    title: 'Gebze Çekici | 7/24 Acil Oto Çekici & Oto Kurtarma — 0542 124 54 48',
-    description: 'Gebze çekici, Gebze oto çekici, Gebze oto kurtarma ve 7/24 yol yardım. TEM Otoyolu, E-5, GOSB, Darıca, Çayırova ve Dilovası’nda kayar kasa hasarsız taşıma: 0542 124 54 48.',
+    title: 'Çayırova Oto Çekici | 7/24 Acil Çekici & Oto Kurtarma — 0542 124 54 48',
+    description: 'Çayırova oto çekici, Çayırova çekici, oto kurtarma ve 7/24 yol yardım. Şekerpınar, Gebze, GOSB, TEM Otoyolu, E-5, Darıca ve Dilovası’nda kayar kasa hasarsız taşıma: 0542 124 54 48.',
     canonicalPath: '/',
     preloadHero: BUSINESS.heroImage.base,
     jsonLd: [
@@ -286,12 +286,12 @@ function buildHome() {
 <body data-theme="cloud-indigo">
 ${renderHeaderNav(null)}
   <main id="main-content">
-    <section class="hero-studio" aria-label="Gebze 7/24 Oto Çekici">
+    <section class="hero-studio" aria-label="Çayırova 7/24 Oto Çekici">
       <div class="container hero-split">
         <div class="hero-left">
-          <h1 class="hero-title">Gebze Çekici &amp; <em>7/24 Oto Kurtarma</em> Hizmetleri</h1>
+          <h1 class="hero-title">Çayırova Oto Çekici &amp; <em>7/24 Oto Kurtarma</em> Hizmetleri</h1>
           <p class="hero-lead">
-            <strong>Gebze oto çekici</strong>, <strong>Gebze oto kurtarma</strong>, <strong>en yakın Gebze çekici</strong> ve <strong>7/24 Gebze yol yardım</strong> hattında aracısız, doğrudan nöbetçi filo. Gebze Merkez, TEM Gebze Gişeleri, D-100, GOSB, Darıca, Çayırova ve Dilovası’nda kayar kasa ve aparatlı hasarsız araç taşıma.
+            <strong>Çayırova oto çekici</strong>, <strong>Çayırova çekici</strong>, <strong>en yakın oto kurtarma</strong> ve <strong>7/24 yol yardım</strong> hattında aracısız, doğrudan nöbetçi filo. Çayırova Merkez, Şekerpınar, Gebze, TEM Otoyolu, D-100, GOSB, Darıca ve Dilovası’nda kayar kasa ve aparatlı hasarsız araç taşıma.
           </p>
           <a href="tel:${BUSINESS.phoneTel}" class="inline-call-cta home-mobile-call" data-call-placement="home_hero_mobile_call">
             ${ICONS.phone}<span>${esc(BUSINESS.phoneDisplay)} — Hemen Ara</span>
@@ -300,7 +300,7 @@ ${renderHeaderNav(null)}
             <a href="tel:${BUSINESS.phoneTel}" class="btn-hero-call" data-call-placement="hero_desktop_call">
               ${ICONS.phone}<span>${esc(BUSINESS.phoneDisplay)} — Hemen Ara</span>
             </a>
-            <a href="https://api.whatsapp.com/send?phone=${BUSINESS.whatsappNumber}" class="btn-hero-wa btn-send-location" data-region="Gebze" rel="noopener noreferrer">
+            <a href="https://api.whatsapp.com/send?phone=${BUSINESS.whatsappNumber}" class="btn-hero-wa btn-send-location" data-region="Çayırova" rel="noopener noreferrer">
               ${ICONS.whatsapp}<span>WhatsApp Konum Gönder</span>
             </a>
           </div>
@@ -314,8 +314,8 @@ ${renderHeaderNav(null)}
 
       <div class="stat-rail" aria-label="Operasyon İstatistikleri">
         <div class="container stat-rail-grid">
-          <div class="stat-cell"><span class="stat-val">7/24 Açık</span><span class="stat-lbl">Kesintisiz Gebze Nöbetçi Filo</span></div>
-          <div class="stat-cell"><span class="stat-val">${REGIONS.length} Bölge</span><span class="stat-lbl">Gebze, TEM, D-100 &amp; OSB Ağı</span></div>
+          <div class="stat-cell"><span class="stat-val">7/24 Açık</span><span class="stat-lbl">Kesintisiz Çayırova Nöbetçi Filo</span></div>
+          <div class="stat-cell"><span class="stat-val">${REGIONS.length} Bölge</span><span class="stat-lbl">Çayırova, Gebze, TEM &amp; OSB Ağı</span></div>
           <div class="stat-cell"><span class="stat-val">Kayar Kasa</span><span class="stat-lbl">Aparatlı &amp; Sıfır Hasar Taşıma</span></div>
           <div class="stat-cell"><span class="stat-val">${esc(BUSINESS.rating.value)} ★</span><span class="stat-lbl">${esc(BUSINESS.rating.count)} Müşteri Yorumu</span></div>
         </div>
@@ -326,7 +326,7 @@ ${renderHeaderNav(null)}
       <div class="container">
         <div class="sec-head">
           <span class="sec-kicker">Uzman Çekici &amp; Yol Yardım Filosu</span>
-          <h2 class="sec-title">Gebze Oto Çekici ve Profesyonel Kurtarma Hizmetlerimiz</h2>
+          <h2 class="sec-title">Çayırova Oto Çekici ve Profesyonel Kurtarma Hizmetlerimiz</h2>
           <p class="sec-desc">Alçak şasili ve lüks otomobillerden kilitli şanzımanlı araçlara, kapalı otopark tahliyesinden OSB ticari filolarına kadar her senaryo için özel donanımlı 7/24 müdahale.</p>
         </div>
         <div class="services-list">${renderServiceCards(SERVICES)}</div>
@@ -349,9 +349,9 @@ ${renderHeaderNav(null)}
     <section id="bolgeler" class="sec-white cv-auto">
       <div class="container">
         <div class="sec-head">
-          <span class="sec-kicker">Gebze &amp; Çevresi ${REGIONS.length} Nöbetçi Nokta</span>
-          <h2 class="sec-title">En Yakın Gebze Çekici Hizmet Bölgelerimiz</h2>
-          <p class="sec-desc">Gebze Merkez başta olmak üzere TEM Otoyolu, D-100, Kuzey Marmara, Osmangazi Köprüsü, GOSB, TOSB, Darıca, Çayırova ve Dilovası genelinde 7/24 en yakın Gebze oto çekici ve kurtarma ağı.</p>
+          <span class="sec-kicker">Çayırova &amp; Gebze ${REGIONS.length} Nöbetçi Nokta</span>
+          <h2 class="sec-title">En Yakın Çayırova Oto Çekici Hizmet Bölgelerimiz</h2>
+          <p class="sec-desc">Çayırova Merkez başta olmak üzere Şekerpınar, Gebze, TEM Otoyolu, D-100, Kuzey Marmara, Osmangazi Köprüsü, GOSB, TOSB, Darıca ve Dilovası genelinde 7/24 en yakın oto çekici ve kurtarma ağı.</p>
         </div>
         <div class="regions-directory">${renderRegionTiles(REGIONS, true)}</div>
         <div class="regions-actions">
@@ -367,7 +367,7 @@ ${renderHeaderNav(null)}
           <div class="sec-head">
             <span class="sec-kicker">Kurumsal Saha Standartlarımız</span>
             <h2 class="sec-title">Neden ${esc(BUSINESS.name)} Tercih Ediliyor?</h2>
-            <p class="sec-desc">Dakik varış, şeffaf ücretlendirme ve sıfır temaslı yükleme disipliniyle Gebze genelinde 7/24 profesyonel yol yardım sunuyoruz.</p>
+            <p class="sec-desc">Dakik varış, şeffaf ücretlendirme ve sıfır temaslı yükleme disipliniyle Çayırova ve Gebze genelinde 7/24 profesyonel yol yardım sunuyoruz.</p>
           </div>
           <a href="/hakkimizda.html" class="btn-dark"><span>Kurumsal &amp; Filomuz</span>${ICONS.arrowRight}</a>
         </div>
@@ -381,7 +381,7 @@ ${renderHeaderNav(null)}
       <div class="container">
         <div class="sec-head">
           <span class="sec-kicker">Gerçek Saha Operasyonları</span>
-          <h2 class="sec-title">Gebze, Otoyol ve OSB Kurtarma Karelerimiz</h2>
+          <h2 class="sec-title">Çayırova, Gebze, Otoyol ve OSB Kurtarma Karelerimiz</h2>
           <p class="sec-desc">Gece ve gündüz vardiyalarında binek, SUV, lüks ve ticari araçlar için gerçekleştirdiğimiz gerçek çekici operasyonlarından kareler.</p>
         </div>
         <div class="gallery-mosaic">${renderGalleryTiles(GALLERY_ITEMS)}</div>
@@ -392,7 +392,7 @@ ${renderHeaderNav(null)}
       <div class="container">
         <div class="sec-head">
           <span class="sec-kicker">Google İşletme Profili Değerlendirmeleri</span>
-          <h2 class="sec-title">Gebze Sürücülerinin Gerçek Deneyimleri</h2>
+          <h2 class="sec-title">Çayırova &amp; Gebze Sürücülerinin Gerçek Deneyimleri</h2>
         </div>
         <div class="rating-bar"><span class="stars-row" aria-hidden="true">${fiveStars}</span><span>${esc(BUSINESS.rating.value)} / 5.0 Google Puanı &middot; ${esc(BUSINESS.rating.count)} Doğrulanmış Müşteri</span></div>
         <div class="reviews-grid">${reviewsHtml}</div>
@@ -402,13 +402,13 @@ ${renderHeaderNav(null)}
     <section id="rehber" class="sec-white cv-auto">
       <div class="container">
         <div class="sec-head">
-          <span class="sec-kicker">Gebze Yol Yardım &amp; Sürücü Rehberi</span>
-          <h2 class="sec-title">Gebze En Yakın Çekici, Otoyol Güvenliği ve Teknik Kılavuz</h2>
+          <span class="sec-kicker">Çayırova Yol Yardım &amp; Sürücü Rehberi</span>
+          <h2 class="sec-title">Çayırova En Yakın Çekici, Otoyol Güvenliği ve Teknik Kılavuz</h2>
         </div>
         <div class="seo-editorial">
-          <h3>Gebze Oto Çekici ve 7/24 Oto Kurtarma Ağımız Hakkında</h3>
-          <p>Kocaeli’nin en yoğun sanayi ve ulaşım koridoru olan <a href="/bolgeler/gebze-oto-cekici.html"><strong>Gebze</strong></a>; <a href="/bolgeler/tem-otoyolu-oto-cekici.html"><strong>TEM Otoyolu</strong></a>, <a href="/bolgeler/e5-gebze-oto-cekici.html"><strong>E-5 Gebze</strong></a>, <a href="/bolgeler/kuzey-marmara-oto-cekici.html"><strong>Kuzey Marmara Otoyolu</strong></a> ve <a href="/bolgeler/osmangazi-koprusu-oto-cekici.html"><strong>Osmangazi Köprüsü</strong></a> kesişiminde her gün yüz binlerce aracın geçtiği kritik bir merkezdir. <strong>${esc(BUSINESS.name)}</strong> olarak <strong>Gebze oto çekici</strong>, <strong>Gebze oto kurtarma</strong> ve <strong>7/24 yol yardım</strong> ihtiyaçlarında <a href="/bolgeler/gosb-oto-cekici.html">GOSB</a>, <a href="/bolgeler/tosb-oto-cekici.html">TOSB</a>, <a href="/bolgeler/darica-oto-cekici.html">Darıca</a>, <a href="/bolgeler/cayirova-oto-cekici.html">Çayırova</a>, <a href="/bolgeler/sekerpinar-oto-cekici.html">Şekerpınar</a> ve <a href="/bolgeler/dilovasi-oto-cekici.html">Dilovası</a> hattındaki aktif nöbetçi araçlarımızla kesintisiz destek sağlıyoruz.</p>
-          <p>Otomatik şanzımanı P konumunda kilitlenen araçlar, elektrikli otomobiller, alçak şasili spor modeller ve kapalı otoparkta mahsur kalan araçlar için standart çekiciler yerine <a href="/hizmetler/kayar-kasa-oto-cekici.html"><strong>kayar kasa oto çekici</strong></a>, <a href="/hizmetler/aparatli-ahtapot-cekici.html"><strong>aparatlı ahtapot çekici</strong></a> ve <a href="/hizmetler/kapali-otopark-cekici.html"><strong>kapalı otopark kurtarıcıları</strong></a> sevk ediyoruz. Aracın çekilmesine gerek kalmayan durumlarda ise 12V/24V korumalı <a href="/hizmetler/aku-takviye.html"><strong>Gebze akü takviye</strong></a> ve <a href="/hizmetler/lastik-yol-yardim.html"><strong>mobil lastik yol yardım</strong></a> ekibimiz doğrudan bulunduğunuz noktada çözüm sunar.</p>
+          <h3>Çayırova Oto Çekici ve 7/24 Oto Kurtarma Ağımız Hakkında</h3>
+          <p>Kocaeli’nin en yoğun sanayi ve ulaşım koridoru olan <a href="/bolgeler/cayirova-oto-cekici.html"><strong>Çayırova</strong></a> ve <a href="/bolgeler/gebze-oto-cekici.html"><strong>Gebze</strong></a>; <a href="/bolgeler/tem-otoyolu-oto-cekici.html"><strong>TEM Otoyolu</strong></a>, <a href="/bolgeler/e5-gebze-oto-cekici.html"><strong>E-5</strong></a>, <a href="/bolgeler/kuzey-marmara-oto-cekici.html"><strong>Kuzey Marmara Otoyolu</strong></a> ve <a href="/bolgeler/osmangazi-koprusu-oto-cekici.html"><strong>Osmangazi Köprüsü</strong></a> kesişiminde her gün yüz binlerce aracın geçtiği kritik bir merkezdir. <strong>${esc(BUSINESS.name)}</strong> olarak <strong>Çayırova oto çekici</strong>, <strong>Çayırova oto kurtarma</strong> ve <strong>7/24 yol yardım</strong> ihtiyaçlarında <a href="/bolgeler/sekerpinar-oto-cekici.html">Şekerpınar</a>, <a href="/bolgeler/gosb-oto-cekici.html">GOSB</a>, <a href="/bolgeler/tosb-oto-cekici.html">TOSB</a>, <a href="/bolgeler/darica-oto-cekici.html">Darıca</a> ve <a href="/bolgeler/dilovasi-oto-cekici.html">Dilovası</a> hattındaki aktif nöbetçi araçlarımızla kesintisiz destek sağlıyoruz.</p>
+          <p>Otomatik şanzımanı P konumunda kilitlenen araçlar, elektrikli otomobiller, alçak şasili spor modeller ve kapalı otoparkta mahsur kalan araçlar için standart çekiciler yerine <a href="/hizmetler/kayar-kasa-oto-cekici.html"><strong>kayar kasa oto çekici</strong></a>, <a href="/hizmetler/aparatli-ahtapot-cekici.html"><strong>aparatlı ahtapot çekici</strong></a> ve <a href="/hizmetler/kapali-otopark-cekici.html"><strong>kapalı otopark kurtarıcıları</strong></a> sevk ediyoruz. Aracın çekilmesine gerek kalmayan durumlarda ise 12V/24V korumalı <a href="/hizmetler/aku-takviye.html"><strong>Çayırova akü takviye</strong></a> ve <a href="/hizmetler/lastik-yol-yardim.html"><strong>mobil lastik yol yardım</strong></a> ekibimiz doğrudan bulunduğunuz noktada çözüm sunar.</p>
         </div>
         <div class="blog-grid">${renderBlogCards(BLOG_DETAIL.slice(0, 3))}</div>
       </div>
@@ -418,7 +418,7 @@ ${renderHeaderNav(null)}
       <div class="container">
         <div class="sec-head">
           <span class="sec-kicker">Sıkça Sorulan Sorular</span>
-          <h2 class="sec-title">Gebze Çekici Hizmeti Hakkında Merak Edilenler</h2>
+          <h2 class="sec-title">Çayırova Oto Çekici Hakkında Merak Edilenler</h2>
         </div>
         ${renderFaqBlock(HOME_FAQS)}
       </div>
@@ -428,20 +428,20 @@ ${renderHeaderNav(null)}
       <div class="container">
         <div class="sec-head">
           <span class="sec-kicker">7/24 Kesintisiz İletişim</span>
-          <h2 class="sec-title">Gebze Nöbetçi Çekici Hattı &amp; Merkez Konumu</h2>
-          <p class="sec-desc">Günün her saatinde doğrudan saha operatörümüzü arayabilir veya WhatsApp üzerinden konum göndererek 7/24 Gebze oto çekici ve yol yardım desteği alabilirsiniz.</p>
+          <h2 class="sec-title">Çayırova Nöbetçi Çekici Hattı &amp; Merkez Konumu</h2>
+          <p class="sec-desc">Günün her saatinde doğrudan saha operatörümüzü arayabilir veya WhatsApp üzerinden konum göndererek 7/24 Çayırova oto çekici ve yol yardım desteği alabilirsiniz.</p>
         </div>
         <div class="contact-grid">
           <div class="contact-panel">
             <div class="contact-row"><span class="contact-ico">${ICONS.phone}</span><div><div class="contact-lbl">7/24 Acil Çekici Hattı</div><a href="tel:${BUSINESS.phoneTel}" class="contact-val" data-call-placement="contact_card_call">${esc(BUSINESS.phoneDisplay)}</a></div></div>
-            <div class="contact-row"><span class="contact-ico">${ICONS.whatsapp}</span><div><div class="contact-lbl">WhatsApp Konum &amp; Destek Hattı</div><a href="https://api.whatsapp.com/send?phone=${BUSINESS.whatsappNumber}" class="contact-val btn-send-location" data-region="Gebze" rel="noopener noreferrer">Anında Konum Paylaş</a></div></div>
+            <div class="contact-row"><span class="contact-ico">${ICONS.whatsapp}</span><div><div class="contact-lbl">WhatsApp Konum &amp; Destek Hattı</div><a href="https://api.whatsapp.com/send?phone=${BUSINESS.whatsappNumber}" class="contact-val btn-send-location" data-region="Çayırova" rel="noopener noreferrer">Anında Konum Paylaş</a></div></div>
             <div class="contact-row"><span class="contact-ico">${ICONS.pin}</span><div><div class="contact-lbl">Merkez İntikal Adresi</div><div class="contact-val">${esc(BUSINESS.address.street)}, ${esc(BUSINESS.address.postalCode)} ${esc(BUSINESS.address.locality)}/${esc(BUSINESS.address.region)}</div></div></div>
             ${BUSINESS.email ? `<div class="contact-row"><span class="contact-ico">${ICONS.mail}</span><div><div class="contact-lbl">Kurumsal E-Posta</div><a href="mailto:${BUSINESS.email}" class="contact-val">${esc(BUSINESS.email)}</a></div></div>` : ''}
             <div class="contact-row"><span class="contact-ico">${ICONS.clock}</span><div><div class="contact-lbl">Çalışma Saatleri</div><div class="contact-val">${esc(BUSINESS.hours)}</div></div></div>
           </div>
           <div class="map-facade">
             <span class="why-circle">${ICONS.pin}</span>
-            <h3>Gebze Merkez Nöbetçi İntikal Haritası</h3>
+            <h3>Çayırova &amp; Gebze Nöbetçi İntikal Haritası</h3>
             <p>Hızlı sayfa açılışı için harita tek tıkla yüklenir.</p>
             <button type="button" class="btn-map" data-map-embed="${esc(BUSINESS.maps.embedUrl)}">${ICONS.pin}<span>Google Haritasını Yükle</span></button>
           </div>
@@ -451,8 +451,8 @@ ${renderHeaderNav(null)}
   </main>
 ${renderLightboxModal()}
 ${renderFooter()}
-${renderStickyActions('Gebze')}
-${renderScripts('Gebze')}`;
+${renderStickyActions('Çayırova')}
+${renderScripts('Çayırova')}`;
 
   writeHtml('index.html', html);
 }
@@ -593,7 +593,7 @@ ${renderHeaderNav(r)}
           <div class="midpage-call-box">
             <div class="midpage-call-copy">
               <strong>${esc(r.name)} En Yakın Çekiciyi Hemen Yönlendirelim</strong>
-              <span>Tek tıkla arayın, doğrudan Gebze saha ekibimize bağlanın.</span>
+              <span>Tek tıkla arayın, doğrudan nöbetçi saha ekibimize bağlanın.</span>
             </div>
             <a href="tel:${BUSINESS.phoneTel}" class="inline-call-cta" data-call-placement="sayfa_alt_arama_butonu">
               ${ICONS.phone}
@@ -694,8 +694,8 @@ ${renderScripts(r.name)}`;
   const bcIdx = [{ label: 'Ana Sayfa', href: '/' }, { label: 'Hizmet Bölgeleri' }];
   const regIndexFaqs = HOME_FAQS.slice(0, 5);
   const headIdx = renderHead({
-    title: 'Gebze Çekici Hizmet Bölgeleri | 35 Nöbetçi Nokta',
-    description: 'Gebze Merkez, GOSB, TEM Gebze, D-100, Darıca, Çayırova, Dilovası, Osmangazi Köprüsü ve 35 farklı noktada 7/24 en yakın oto çekici.',
+    title: `Çayırova & Gebze Çekici Hizmet Bölgeleri | ${REGIONS.length} Nöbetçi Nokta`,
+    description: `Çayırova, Şekerpınar, Gebze, GOSB, TEM Otoyolu, D-100, Darıca, Dilovası, Kuzey Marmara ve ${REGIONS.length} farklı noktada 7/24 en yakın oto çekici.`,
     canonicalPath: '/bolgeler/',
     jsonLd: [localBusinessSchema({ canonicalPath: '/bolgeler/' }), breadcrumbSchema(bcIdx), faqSchema(regIndexFaqs)]
   });
@@ -707,8 +707,8 @@ ${renderHeaderNav(null)}
     <section class="page-intro-hero">
       <div class="container">
         ${renderBreadcrumb(bcIdx)}
-        <h1>Gebze Çekici &amp; Oto Kurtarma Hizmet Bölgelerimiz (${REGIONS.length} Bölge)</h1>
-        <p class="hero-lead">Gebze’nin tüm mahalleleri, organize sanayi bölgeleri (GOSB, TOSB, Güzeller OSB, İMES), TEM Otoyolu, D-100, Kuzey Marmara ve Osmangazi Köprüsü geçişlerinde 7/24 nöbetçi çekici filomuzla hizmetinizdeyiz.</p>
+        <h1>Çayırova &amp; Gebze Oto Çekici Hizmet Bölgelerimiz (${REGIONS.length} Bölge)</h1>
+        <p class="hero-lead">Çayırova ve Gebze’nin tüm mahalleleri, organize sanayi bölgeleri (GOSB, TOSB, Güzeller OSB, İMES), TEM Otoyolu, D-100, Kuzey Marmara ve Osmangazi Köprüsü geçişlerinde 7/24 nöbetçi çekici filomuzla hizmetinizdeyiz.</p>
       </div>
     </section>
 
@@ -752,8 +752,8 @@ ${renderHeaderNav(null)}
   </main>
 ${renderLightboxModal()}
 ${renderFooter()}
-${renderStickyActions('Gebze')}
-${renderScripts('Gebze')}`;
+${renderStickyActions('Çayırova')}
+${renderScripts('Çayırova')}`;
 
   writeHtml('bolgeler/index.html', idxHtml);
 }
@@ -791,12 +791,12 @@ ${renderHeaderNav(null)}
         <div class="hero-left">
           ${renderBreadcrumb(bc)}
           <span class="region-eta-chip">${esc(s.tag)}</span>
-          <h1 class="hero-title">${esc(s.name)} — <em>Gebze 7/24</em></h1>
+          <h1 class="hero-title">${esc(s.name)} — <em>Çayırova &amp; Gebze 7/24</em></h1>
           <p class="hero-lead">${esc(d.lead)}</p>
         </div>
         <div class="hero-right">
           <div class="hero-frame">
-            ${pictureTag(s.img, `${s.name} — Gebze ${BUSINESS.name}`, { eager: true })}
+            ${pictureTag(s.img, `${s.name} — ${BUSINESS.name}`, { eager: true })}
           </div>
         </div>
       </div>
@@ -852,8 +852,8 @@ ${renderHeaderNav(null)}
     </section>
   </main>
 ${renderFooter()}
-${renderStickyActions('Gebze')}
-${renderScripts('Gebze')}`;
+${renderStickyActions('Çayırova')}
+${renderScripts('Çayırova')}`;
 
     writeHtml(`hizmetler/${s.slug}.html`, html);
   });
@@ -862,7 +862,7 @@ ${renderScripts('Gebze')}`;
   const bcIdx = [{ label: 'Ana Sayfa', href: '/' }, { label: 'Hizmetlerimiz' }];
   const svcFaqs = HOME_FAQS.slice(0, 5);
   const headIdx = renderHead({
-    title: 'Gebze Oto Çekici & Yol Yardım Hizmetlerimiz | 7/24 Gebze Çekici',
+    title: 'Çayırova Oto Çekici & Yol Yardım Hizmetlerimiz | 7/24 Çekici',
     description: 'Kayar kasa oto çekici, kazalı oto kurtarma, aparatlı ahtapot çekici, kapalı otopark çekici, akü takviye, mobil lastik ve ticari filo çözümleri.',
     canonicalPath: '/hizmetler/',
     jsonLd: [localBusinessSchema({ canonicalPath: '/hizmetler/' }), breadcrumbSchema(bcIdx), faqSchema(svcFaqs)]
@@ -875,7 +875,7 @@ ${renderHeaderNav(null)}
     <section class="page-intro-hero">
       <div class="container">
         ${renderBreadcrumb(bcIdx)}
-        <h1>Gebze Oto Çekici &amp; Yol Yardım Hizmetlerimiz</h1>
+        <h1>Çayırova Oto Çekici &amp; Yol Yardım Hizmetlerimiz</h1>
         <p class="hero-lead">Her araç tipine ve arıza senaryosuna özel donanımlı kayar kasa, ahtapot vinç, alçak tavan otopark kurtarıcısı ve 12V/24V mobil yol yardım filomuzla 7/24 yanınızdayız.</p>
       </div>
     </section>
@@ -921,8 +921,8 @@ ${renderHeaderNav(null)}
     </section>
   </main>
 ${renderFooter()}
-${renderStickyActions('Gebze')}
-${renderScripts('Gebze')}`;
+${renderStickyActions('Çayırova')}
+${renderScripts('Çayırova')}`;
 
   writeHtml('hizmetler/index.html', idxHtml);
 }
@@ -1014,7 +1014,7 @@ ${renderHeaderNav(null)}
             </div>
           </div>
           <div class="sidebar-card">
-            <h3>Popüler Gebze Bölgeleri</h3>
+            <h3>Popüler Hizmet Bölgeleri</h3>
             <div class="sidebar-links">
               ${REGIONS.slice(0, 6).map(r => `<a href="/bolgeler/${r.slug}-oto-cekici.html">${esc(r.name)}</a>`).join('')}
             </div>
@@ -1037,15 +1037,15 @@ ${renderHeaderNav(null)}
       <div class="container">
         <div class="sec-head">
           <span class="sec-kicker">Diğer Sürücü Rehberleri</span>
-          <h2 class="sec-title">İlginizi Çekebilecek Gebze Yol Yardım Kılavuzları</h2>
+          <h2 class="sec-title">İlginizi Çekebilecek Yol Yardım Kılavuzları</h2>
         </div>
         <div class="blog-grid">${renderBlogCards(BLOG_DETAIL.filter(b => b.slug !== post.slug).slice(0, 3))}</div>
       </div>
     </section>
   </main>
 ${renderFooter()}
-${renderStickyActions('Gebze')}
-${renderScripts('Gebze')}`;
+${renderStickyActions('Çayırova')}
+${renderScripts('Çayırova')}`;
 
     writeHtml(`blog/${post.slug}.html`, html);
   });
@@ -1054,8 +1054,8 @@ ${renderScripts('Gebze')}`;
   const bcIdx = [{ label: 'Ana Sayfa', href: '/' }, { label: 'Sürücü Rehberi' }];
   const blogFaqs = HOME_FAQS.slice(0, 4);
   const headIdx = renderHead({
-    title: 'Gebze Sürücü Rehberi & Yol Yardım Blogu | Gebze Çekici',
-    description: 'Gebze oto çekici rehberi, otomatik ve elektrikli araç çekim kuralları, TEM otoyol güvenliği ve yerinde akü takviye kılavuzları.',
+    title: 'Sürücü Rehberi & Yol Yardım Blogu | Çayırova Oto Çekici',
+    description: 'Çayırova ve Gebze oto çekici rehberi, otomatik ve elektrikli araç çekim kuralları, TEM otoyol güvenliği ve yerinde akü takviye kılavuzları.',
     canonicalPath: '/blog/',
     jsonLd: [localBusinessSchema({ canonicalPath: '/blog/' }), breadcrumbSchema(bcIdx), faqSchema(blogFaqs)]
   });
@@ -1067,8 +1067,8 @@ ${renderHeaderNav(null)}
     <section class="page-intro-hero">
       <div class="container">
         ${renderBreadcrumb(bcIdx)}
-        <h1>Gebze Sürücü Rehberi &amp; Yol Yardım Kılavuzları</h1>
-        <p class="hero-lead">Yolda kaldığınızda doğru güvenlik adımlarını atmanız, aracınızı hasarsız taşıtmanız ve Gebze’de en hızlı çözümü bulmanız için teknik saha rehberlerimiz.</p>
+        <h1>Sürücü Rehberi &amp; Yol Yardım Kılavuzları</h1>
+        <p class="hero-lead">Yolda kaldığınızda doğru güvenlik adımlarını atmanız, aracınızı hasarsız taşıtmanız ve Çayırova ile Gebze’de en hızlı çözümü bulmanız için teknik saha rehberlerimiz.</p>
       </div>
     </section>
 
@@ -1101,8 +1101,8 @@ ${renderHeaderNav(null)}
     </section>
   </main>
 ${renderFooter()}
-${renderStickyActions('Gebze')}
-${renderScripts('Gebze')}`;
+${renderStickyActions('Çayırova')}
+${renderScripts('Çayırova')}`;
 
   writeHtml('blog/index.html', idxHtml);
 }
@@ -1123,8 +1123,8 @@ function buildStaticPages() {
   ];
 
   const aboutHtml = `${renderHead({
-    title: 'Hakkımızda & Modern Çekici Filomuz | Gebze Çekici',
-    description: 'Gebze 7/24 oto çekici ve oto kurtarma filomuz, kayar kasa, ahtapot ve kapalı otopark donanım standartlarımız hakkında detaylı bilgi.',
+    title: 'Hakkımızda & Modern Çekici Filomuz | Çayırova Oto Çekici',
+    description: 'Çayırova ve Gebze 7/24 oto çekici ve oto kurtarma filomuz, kayar kasa, ahtapot ve kapalı otopark donanım standartlarımız hakkında detaylı bilgi.',
     canonicalPath: '/hakkimizda.html',
     jsonLd: [localBusinessSchema({ canonicalPath: '/hakkimizda.html' }), breadcrumbSchema(bcAbout), faqSchema(aboutFaqs)]
   })}
@@ -1134,9 +1134,9 @@ ${renderHeaderNav(null)}
     <section class="page-intro-hero">
       <div class="container">
         ${renderBreadcrumb(bcAbout)}
-        <span class="region-eta-chip">Gebze &amp; Kocaeli 7/24 Nöbetçi Çekici Filosu</span>
+        <span class="region-eta-chip">Çayırova &amp; Gebze 7/24 Nöbetçi Çekici Filosu</span>
         <h1>${esc(BUSINESS.name)} — Profesyonel Oto Kurtarma &amp; Filo Standartlarımız</h1>
-        <p class="hero-lead">Gebze Merkez, TEM, D-100, Kuzey Marmara, Osmangazi Köprüsü ve tüm organize sanayi bölgelerinde dürüst esnaflık, telefonda net sabit fiyat ve hasarsız araç taşıma ilkesiyle 7/24 hizmet veriyoruz.</p>
+        <p class="hero-lead">Çayırova, Şekerpınar, Gebze, TEM, D-100, Kuzey Marmara, Osmangazi Köprüsü ve tüm organize sanayi bölgelerinde dürüst esnaflık, telefonda net sabit fiyat ve hasarsız araç taşıma ilkesiyle 7/24 hizmet veriyoruz.</p>
       </div>
     </section>
 
@@ -1144,7 +1144,7 @@ ${renderHeaderNav(null)}
       <div class="container stat-rail-grid">
         <div class="stat-cell"><span class="stat-val">${esc(BUSINESS.foundedYears)} Yıl</span><span class="stat-lbl">Saha &amp; Operasyon Tecrübesi</span></div>
         <div class="stat-cell"><span class="stat-val">7/24</span><span class="stat-lbl">Kesintisiz Nöbetçi Kadro</span></div>
-        <div class="stat-cell"><span class="stat-val">${REGIONS.length} Bölge</span><span class="stat-lbl">Gebze &amp; Çevresi Kapsama</span></div>
+        <div class="stat-cell"><span class="stat-val">${REGIONS.length} Bölge</span><span class="stat-lbl">Çayırova &amp; Gebze Kapsama</span></div>
         <div class="stat-cell"><span class="stat-val">${esc(BUSINESS.rating.value)} ★</span><span class="stat-lbl">Müşteri Memnuniyeti</span></div>
       </div>
     </div>
@@ -1152,12 +1152,12 @@ ${renderHeaderNav(null)}
     <section class="sec-white">
       <div class="container about-split">
         <div class="article-body">
-          <h2>Biz Kimiz &amp; Neden Gebze’de Fark Yaratıyoruz?</h2>
-          <p>${esc(BUSINESS.legalName)} olarak Gebze’nin yoğun sanayi, otoyol ve şehir içi trafiğinde yolda kalan sürücülerin yaşadığı stresi çok iyi biliyoruz. Amacımız yalnızca aracı bir noktadan diğerine götürmek değil; aradığınız ilk saniyeden teslimata kadar şeffaf, hızlı ve tek çiziksiz bir kurtarma deneyimi sunmaktır.</p>
+          <h2>Biz Kimiz &amp; Neden Çayırova ve Gebze’de Fark Yaratıyoruz?</h2>
+          <p>${esc(BUSINESS.legalName)} olarak Çayırova ve Gebze’nin yoğun sanayi, otoyol ve şehir içi trafiğinde yolda kalan sürücülerin yaşadığı stresi çok iyi biliyoruz. Amacımız yalnızca aracı bir noktadan diğerine götürmek değil; aradığınız ilk saniyeden teslimata kadar şeffaf, hızlı ve tek çiziksiz bir kurtarma deneyimi sunmaktır.</p>
           <p>Aracısız çalışan kendi nöbetçi ekibimiz sayesinde telefonda verdiğimiz sabit fiyat dışında sonradan sürpriz masraf talep etmiyor, her araç tipine uygun modern hidrolik donanımla sahaya çıkıyoruz.</p>
         </div>
         <div class="about-media">
-          ${pictureTag(BUSINESS.heroImage.base, `${BUSINESS.name} Gebze modern çekici filosu`)}
+          ${pictureTag(BUSINESS.heroImage.base, `${BUSINESS.name} modern çekici filosu`)}
         </div>
       </div>
     </section>
@@ -1208,16 +1208,16 @@ ${renderHeaderNav(null)}
   </main>
 ${renderLightboxModal()}
 ${renderFooter()}
-${renderStickyActions('Gebze')}
-${renderScripts('Gebze')}`;
+${renderStickyActions('Çayırova')}
+${renderScripts('Çayırova')}`;
   writeHtml('hakkimizda.html', aboutHtml);
 
   // --- GALERİ ---
   const bcGal = [{ label: 'Ana Sayfa', href: '/' }, { label: 'Galeri' }];
   const galFaqs = HOME_FAQS.slice(0, 4);
   const galHtml = `${renderHead({
-    title: 'Saha Operasyonları Galerisi | Gebze 7/24 Oto Çekici',
-    description: 'Gebze, TEM, D-100, GOSB, Darıca ve Çayırova’da gerçekleştirdiğimiz kayar kasa, ahtapot ve ticari çekici operasyonlarından gerçek kareler.',
+    title: 'Saha Operasyonları Galerisi | Çayırova Oto Çekici',
+    description: 'Çayırova, Şekerpınar, Gebze, TEM, D-100, GOSB ve Darıca’da gerçekleştirdiğimiz kayar kasa, ahtapot ve ticari çekici operasyonlarından gerçek kareler.',
     canonicalPath: '/galeri.html',
     jsonLd: [localBusinessSchema({ canonicalPath: '/galeri.html' }), breadcrumbSchema(bcGal), faqSchema(galFaqs)]
   })}
@@ -1228,7 +1228,7 @@ ${renderHeaderNav(null)}
       <div class="container">
         ${renderBreadcrumb(bcGal)}
         <h1>Gerçek Saha Operasyonları &amp; Çekici Galerimiz</h1>
-        <p class="hero-lead">Gebze, TEM Otoyolu, D-100 ve organize sanayi bölgelerinde gece gündüz gerçekleştirdiğimiz sıfır hasarlı araç taşıma ve kurtarma çalışmalarımız.</p>
+        <p class="hero-lead">Çayırova, Gebze, TEM Otoyolu, D-100 ve organize sanayi bölgelerinde gece gündüz gerçekleştirdiğimiz sıfır hasarlı araç taşıma ve kurtarma çalışmalarımız.</p>
       </div>
     </section>
 
@@ -1262,15 +1262,15 @@ ${renderHeaderNav(null)}
   </main>
 ${renderLightboxModal()}
 ${renderFooter()}
-${renderStickyActions('Gebze')}
-${renderScripts('Gebze')}`;
+${renderStickyActions('Çayırova')}
+${renderScripts('Çayırova')}`;
   writeHtml('galeri.html', galHtml);
 
   // --- İLETİŞİM ---
   const bcContact = [{ label: 'Ana Sayfa', href: '/' }, { label: 'İletişim' }];
   const contactHtml = `${renderHead({
-    title: 'İletişim & 7/24 Gebze Çekici Telefonu | Gebze Çekici',
-    description: 'Gebze 7/24 acil oto çekici telefon numarası, WhatsApp konum hattı, e-posta ve Gebze Merkez intikal konumu.',
+    title: 'İletişim & 7/24 Çayırova Oto Çekici Telefonu | Çayırova Oto Çekici',
+    description: 'Çayırova ve Gebze 7/24 acil oto çekici telefon numarası, WhatsApp konum hattı ve merkez intikal konumu.',
     canonicalPath: '/iletisim.html',
     jsonLd: [localBusinessSchema({ canonicalPath: '/iletisim.html' }), breadcrumbSchema(bcContact)]
   })}
@@ -1280,7 +1280,7 @@ ${renderHeaderNav(null)}
     <section class="page-intro-hero">
       <div class="container">
         ${renderBreadcrumb(bcContact)}
-        <h1>7/24 Gebze Oto Çekici İletişim &amp; Konum</h1>
+        <h1>7/24 Çayırova Oto Çekici İletişim &amp; Konum</h1>
         <p class="hero-lead">Günün her saatinde doğrudan saha operatörümüzü arayabilir veya WhatsApp üzerinden canlı konumunuzu göndererek en yakın çekiciyi hemen çağırabilirsiniz.</p>
       </div>
     </section>
@@ -1289,14 +1289,14 @@ ${renderHeaderNav(null)}
       <div class="container contact-grid">
         <div class="contact-panel">
           <div class="contact-row"><span class="contact-ico">${ICONS.phone}</span><div><div class="contact-lbl">7/24 Acil Çekici Hattı</div><a href="tel:${BUSINESS.phoneTel}" class="contact-val" data-call-placement="contact_page_call">${esc(BUSINESS.phoneDisplay)}</a></div></div>
-          <div class="contact-row"><span class="contact-ico">${ICONS.whatsapp}</span><div><div class="contact-lbl">WhatsApp Konum Hattı</div><a href="https://api.whatsapp.com/send?phone=${BUSINESS.whatsappNumber}" class="contact-val btn-send-location" data-region="Gebze" rel="noopener noreferrer">Anında Konum Paylaş</a></div></div>
+          <div class="contact-row"><span class="contact-ico">${ICONS.whatsapp}</span><div><div class="contact-lbl">WhatsApp Konum Hattı</div><a href="https://api.whatsapp.com/send?phone=${BUSINESS.whatsappNumber}" class="contact-val btn-send-location" data-region="Çayırova" rel="noopener noreferrer">Anında Konum Paylaş</a></div></div>
           <div class="contact-row"><span class="contact-ico">${ICONS.pin}</span><div><div class="contact-lbl">Merkez İntikal Adresi</div><div class="contact-val">${esc(BUSINESS.address.street)}, ${esc(BUSINESS.address.postalCode)} ${esc(BUSINESS.address.locality)}/${esc(BUSINESS.address.region)}</div></div></div>
           ${BUSINESS.email ? `<div class="contact-row"><span class="contact-ico">${ICONS.mail}</span><div><div class="contact-lbl">Kurumsal E-Posta</div><a href="mailto:${BUSINESS.email}" class="contact-val">${esc(BUSINESS.email)}</a></div></div>` : ''}
           <div class="contact-row"><span class="contact-ico">${ICONS.clock}</span><div><div class="contact-lbl">Çalışma Saatleri</div><div class="contact-val">${esc(BUSINESS.hours)}</div></div></div>
         </div>
         <div class="map-facade">
           <span class="why-circle">${ICONS.pin}</span>
-          <h3>Gebze Merkez Nöbetçi İntikal Haritası</h3>
+          <h3>Çayırova &amp; Gebze Nöbetçi İntikal Haritası</h3>
           <p>Hızlı sayfa açılışı için harita tek tıkla yüklenir.</p>
           <button type="button" class="btn-map" data-map-embed="${esc(BUSINESS.maps.embedUrl)}">${ICONS.pin}<span>Google Haritasını Yükle</span></button>
         </div>
@@ -1304,14 +1304,14 @@ ${renderHeaderNav(null)}
     </section>
   </main>
 ${renderFooter()}
-${renderStickyActions('Gebze')}
-${renderScripts('Gebze')}`;
+${renderStickyActions('Çayırova')}
+${renderScripts('Çayırova')}`;
   writeHtml('iletisim.html', contactHtml);
 
   // --- GİZLİLİK & KVKK POLİTİKASI ---
   const bcKvkk = [{ label: 'Ana Sayfa', href: '/' }, { label: 'Gizlilik & KVKK Politikası' }];
   const kvkkHtml = `${renderHead({
-    title: 'Gizlilik, Çerez ve KVKK Aydınlatma Metni | Gebze Çekici',
+    title: 'Gizlilik, Çerez ve KVKK Aydınlatma Metni | Çayırova Oto Çekici',
     description: '6698 sayılı KVKK kapsamında kişisel verilerin korunması, çerez kullanımı ve gizlilik politikamız.',
     canonicalPath: '/gizlilik-politikasi.html',
     jsonLd: [localBusinessSchema({ canonicalPath: '/gizlilik-politikasi.html' }), breadcrumbSchema(bcKvkk)]
@@ -1349,14 +1349,14 @@ ${renderHeaderNav(null)}
     </section>
   </main>
 ${renderFooter()}
-${renderStickyActions('Gebze')}
-${renderScripts('Gebze')}`;
+${renderStickyActions('Çayırova')}
+${renderScripts('Çayırova')}`;
   writeHtml('gizlilik-politikasi.html', kvkkHtml);
 
   // --- 404 ---
   const html404 = `${renderHead({
-    title: 'Sayfa Bulunamadı (404) | Gebze Çekici',
-    description: 'Aradığınız sayfa bulunamadı. Gebze 7/24 acil oto çekici için hemen arayabilir veya ana sayfaya dönebilirsiniz.',
+    title: 'Sayfa Bulunamadı (404) | Çayırova Oto Çekici',
+    description: 'Aradığınız sayfa bulunamadı. Çayırova ve Gebze 7/24 acil oto çekici için hemen arayabilir veya ana sayfaya dönebilirsiniz.',
     canonicalPath: '',
     noindex: true
   })}
@@ -1366,7 +1366,7 @@ ${renderHeaderNav(null)}
     <section class="page-intro-hero">
       <div class="container" style="text-align:center; padding: 48px 0;">
         <h1>404 — Aradığınız Sayfa Bulunamadı</h1>
-        <p class="hero-lead" style="margin: 14px auto 26px;">Sayfa taşınmış veya kaldırılmış olabilir. Gebze’de acil çekiciye ihtiyacınız varsa hemen arayabilir ya da ana sayfaya dönebilirsiniz.</p>
+        <p class="hero-lead" style="margin: 14px auto 26px;">Sayfa taşınmış veya kaldırılmış olabilir. Çayırova ve Gebze’de acil çekiciye ihtiyacınız varsa hemen arayabilir ya da ana sayfaya dönebilirsiniz.</p>
         <div style="display:flex; flex-wrap:wrap; gap:12px; justify-content:center;">
           <a href="tel:${BUSINESS.phoneTel}" class="btn-dark">${ICONS.phone}<span>${esc(BUSINESS.phoneDisplay)} — Hemen Ara</span></a>
           <a href="/" class="btn-line"><span>Ana Sayfaya Dön</span>${ICONS.arrowRight}</a>
@@ -1375,8 +1375,8 @@ ${renderHeaderNav(null)}
     </section>
   </main>
 ${renderFooter()}
-${renderStickyActions('Gebze')}
-${renderScripts('Gebze')}`;
+${renderStickyActions('Çayırova')}
+${renderScripts('Çayırova')}`;
   writeHtml('404.html', html404);
 }
 
