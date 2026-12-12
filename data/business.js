@@ -69,13 +69,13 @@ const BUSINESS = {
    * Hesaplar açıldığında sadece aşağıdaki değerler doldurulup generator çalıştırılır.
    */
   analytics: {
-    gtmId: 'GTM-TTVLQCD9',         // Google Tag Manager (Analitik)
-    adsGtmId: 'GTM-TB4ZH234',      // Google Tag Manager (Google Ads)
-    ga4Id: '',                     // Örn: 'G-XXXXXXXXXX'
-    adsId: '',                     // Örn: 'AW-XXXXXXXXXX'
-    adsCallConversion: '',         // Örn: 'AW-XXXXXXXXXX/AbCdEfGhIjKlMnOp' (Birincil: Telefon)
-    adsWhatsappConversion: '',     // Örn: 'AW-XXXXXXXXXX/QrStUvWxYz123456' (İkincil: WhatsApp)
-    searchConsoleVerification: ''  // Örn: 'google-site-verification-kodu'
+    gtmId: 'GTM-TTVLQCD9',                              // Google Tag Manager (Analitik)
+    adsGtmId: 'GTM-TB4ZH234',                           // Google Tag Manager (Google Ads)
+    ga4Id: 'G-SDZ686X8MV',                              // GA4 Ölçüm Kimliği
+    adsId: 'AW-18621052207',                            // Google Ads Etiketi (CID: 970-077-7682)
+    adsCallConversion: 'AW-18621052207/JrYZCMPNsccdEK_qmq9F',     // Birincil: Telefon Araması - Site
+    adsWhatsappConversion: 'AW-18621052207/fun2CMbNsccdEK_qmq9F', // İkincil: WhatsApp Tıklaması - Site
+    searchConsoleVerification: ''                       // HTML dosyası ile doğrulandı: google0e49265a46f5e458.html
   },
 
   heroImage: {

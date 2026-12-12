@@ -13,12 +13,12 @@ Site tasarımı onaylanıp tüm iç sayfalar (35 bölge, 9 hizmet, blog, kurumsa
 - [ ] **Google İşletme Profili (GBP)** gerçek harita paylaşım linki (varsa)
 
 ## 2. Analitik, Search Console & Google Ads Altyapısı
-- [ ] **GA4 Ölçüm Kimliği** (`G-XXXXXXXXXX`)
-- [ ] **Google Search Console** doğrulama kodu (`google-site-verification`)
-- [ ] **Google Ads Kimliği** (`AW-XXXXXXXXXX`)
-- [ ] **Birincil Dönüşüm Etiketi (Telefon)** (`AW-XXXXXXXXXX/XXXX`)
-- [ ] **İkincil Dönüşüm Etiketi (WhatsApp)** (`AW-XXXXXXXXXX/XXXX`)
-- [ ] **Getpin Ads Guard v3.0 `SITE_ID`** — Şu an: `gebze-emr` (panele eklenip `AW-` etiketiyle bağlanacak)
+- [x] **GA4 Ölçüm Kimliği** (`G-SDZ686X8MV` / `GTM-TTVLQCD9` — Veri akışı `https://cayirovaotocekici.com`)
+- [x] **Google Search Console** doğrulandı (`google0e49265a46f5e458.html` + `sitemap.xml` gönderildi)
+- [x] **Google Ads Kimliği** (`AW-18621052207` / `GTM-TB4ZH234` / CID: `970-077-7682`)
+- [x] **Birincil Dönüşüm Etiketi (Telefon)** (`AW-18621052207/JrYZCMPNsccdEK_qmq9F`)
+- [x] **İkincil Dönüşüm Etiketi (WhatsApp)** (`AW-18621052207/fun2CMbNsccdEK_qmq9F`)
+- [x] **Getpin Ads Guard v3.0 `SITE_ID`** — `gebze-emr` (Domain `cayirovaotocekici.com`, CID `9700777682`, Offline Dönüşüm `7934338761`, Telegram aktif)
 
 ## 3. Google Ads Kampanya Kurulumu İçin Ek Brifing (Anayasa Bölüm 0)
 - [ ] Vergi No / TCKN & yönetici MCC CID
