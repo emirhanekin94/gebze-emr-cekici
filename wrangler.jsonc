@@ -1,8 +1,27 @@
 {
   "name": "gebze-emr-cekici",
+  "main": "edge-shield.js",
   "compatibility_date": "2026-12-07",
   "assets": {
     "directory": ".",
-    "not_found_handling": "404-page"
-  }
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": [
+      "/*",
+      "!/css/*",
+      "!/js/*",
+      "!/images/*",
+      "!/favicon.ico",
+      "!/robots.txt",
+      "!/sitemap.xml",
+      "!/site.webmanifest",
+      "!/llms.txt"
+    ]
+  },
+  "services": [
+    {
+      "binding": "ADS_GUARD",
+      "service": "getpin-ads-guard"
+    }
+  ]
 }

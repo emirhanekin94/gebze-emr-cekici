@@ -1,4 +1,7 @@
 wrangler.jsonc
+edge-shield.js
+.wrangler
+.wrangler/
 .assetsignore
 .git
 .gitignore
